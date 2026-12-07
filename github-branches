@@ -1,0 +1,4 @@
+git branch -vv
+* bug-fix-revert 78f3f3f [origin/bug-fix-revert] Revert "Fix footer year from 2022 to 2023"
+  bug-fix-typo   ffd2f6f [origin/bug-fix-typo] Fix footer year from 2022 to 2023
+  main           ffd2f6f [origin/main: ahead 1, behind 1] Fix footer year from 2022 to 2023
